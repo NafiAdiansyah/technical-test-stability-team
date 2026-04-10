@@ -1,0 +1,32 @@
+# -------------
+# Go Standard
+# -------------
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Dependency directory
+# vendor/
+
+# Go workspace file
+go.work
+
+# -------------
+# Project Spesific
+# -------------
+# Environment Variables
+.env
+.env.*
+
+# Project Documentation / Analysis
+code_analysis.md
+Dokumentasi_Perbaikan.md
